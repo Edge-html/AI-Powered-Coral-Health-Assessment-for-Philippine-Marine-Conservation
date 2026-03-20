@@ -4,11 +4,14 @@
 [![Framework-PyTorch](https://img.shields.io/badge/Classification-PyTorch-red)](https://pytorch.org)
 [![Location-Philippines](https://img.shields.io/badge/Region-Philippines-blue)](https://github.com/)
 
+Download Model Weights
+You can download the trained EfficientNet-B0 weights [here](https://drive.google.com/drive/folders/1QFXplLhk6sdR2nObr21LQ2ZsDFeVrzJR?usp=sharing).
+
 This repository hosts a **two-stage deep learning framework** designed to automate the monitoring of coral reef health. By integrating semantic segmentation and image classification, the system minimizes environmental "noise" (sand, rocks, fish) to provide more accurate health diagnostics compared to single-model approaches.
 
 ---
 
-## Project Overview
+Project Overview
 
 * **Environmental Crisis:** Coral reefs in the Philippines are under severe threat, with nearly 40–50% classified in poor or fair condition.
 * **The Gap:** Traditional manual monitoring is labor-intensive, subjective, and difficult to scale.
@@ -16,7 +19,7 @@ This repository hosts a **two-stage deep learning framework** designed to automa
 
 ---
 
-## Pipeline Architecture
+Pipeline Architecture
 
 The project follows an **Input-Process-Output (IPO)** framework for clear data flow and system validation.
 
@@ -43,7 +46,7 @@ Analyzes the "coral-only" segmented images to categorize health status.
 
 ---
 
-##Dataset & Impact
+Dataset & Impact
 
 * **Training/Validation:** 923 images (438 healthy, 485 bleached) sourced from Kaggle.
 * **Testing:** 50 unseen images used to validate real-world generalization.
@@ -51,7 +54,7 @@ Analyzes the "coral-only" segmented images to categorize health status.
 
 ---
 
-##Future Work
+Future Work
 
 To reach higher performance benchmarks, future iterations will focus on:
 * Expanding the dataset with more diverse Philippine-specific reef imagery.
@@ -60,7 +63,7 @@ To reach higher performance benchmarks, future iterations will focus on:
 
 ---
 
-##Authors
+Authors
 
 * **Anna Maria Theresa C. Hermoso**
 * **Ian Carl P. Solana**
